@@ -8,7 +8,7 @@ Deterministic: every run writes the same bytes.
 
 import os
 
-LINE = "Tell one person you're starting over today \u2014 a fresh start feels lighter once someone knows."
+LINE = "Put down one thing you no longer need to carry, and start with the hands that are free."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
